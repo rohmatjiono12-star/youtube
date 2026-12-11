@@ -207,7 +207,7 @@ fun MetricCard(label: String, value: String, modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun Field(label: String, value: String, onValue: (String) -> Unit, numeric: Boolean = true) {
+fun Field(label: String, value: String, numeric: Boolean = true, onValue: (String) -> Unit) {
     OutlinedTextField(
         value = value, onValueChange = onValue, label = { Text(label) },
         modifier = Modifier.fillMaxWidth(), singleLine = true,
